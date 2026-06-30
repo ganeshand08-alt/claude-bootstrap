@@ -1,0 +1,9 @@
+# Memory Index
+
+One line per fact file. Keep this index in sync whenever you add or update a memory file.
+
+Format: `- [Title](filename.md) — one-line summary`
+
+<!-- Example (delete once you have real entries):
+- [Who the user is](user.md) — role, working style, key preferences
+-->

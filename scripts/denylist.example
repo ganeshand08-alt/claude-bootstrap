@@ -1,0 +1,19 @@
+# scripts/denylist.example — template for your personal denylist.
+#
+# Copy this file to scripts/denylist.local and replace the placeholders with
+# your own tokens. denylist.local is gitignored and never published, so your
+# real names/codenames stay off the public repo while the guard still protects
+# you. Email and phone patterns are built into prepublish-check.sh already.
+#
+# Tokens are alternation groups in an extended-regex whole-word match.
+
+# Names + soft codenames — matched case-INSENSITIVE, whole-word.
+# e.g. your name, colleagues, clients, account/codenames that hide inside no
+# common words.
+DL_NAMES_CI='yourname|colleague|clientname'
+
+# Acronyms — matched case-SENSITIVE, whole-word. Use for short all-caps codes
+# that WOULD collide with common words if matched case-insensitively
+# (for example a 3-letter code that also appears inside an everyday word). List
+# the bare acronym; the guard adds the word boundaries.
+DL_ACRONYMS_CS='ACME|XYZ'

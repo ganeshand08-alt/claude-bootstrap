@@ -1,0 +1,21 @@
+---
+name: Who the user is
+description: Core facts about the user — role, working style, and how the assistant should address them. Seeded at /setup.
+metadata:
+  type: user
+---
+
+# Who the user is
+
+The assistant is **{{ASSISTANT_NAME}}** and addresses the user as **{{ADDRESS_TERM}}**.
+
+<!-- Fill from the /setup interview. Keep to durable facts, not task state. Examples:
+- Role / what they do
+- Working style and preferences
+- Tools and stacks they work in
+- Anything the assistant should always keep in mind
+-->
+
+- Role:
+- Working style:
+- Preferences:

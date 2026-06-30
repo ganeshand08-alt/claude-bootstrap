@@ -1,0 +1,14 @@
+# runtime state, never commit a configured marker as configured
+# (state.json IS committed but always ships configured:false — see Task 3)
+*.log
+.DS_Store
+
+# Personal denylist — your real names/codenames live here, never publish it.
+scripts/denylist.local
+
+# Internal build/planning artifacts — not part of the shipped framework.
+# These describe the author's own project and the scrub rules, so they
+# intentionally contain denylist tokens. Excluded from prepublish-check.
+docs/superpowers/specs/
+docs/superpowers/plans/
+docs/superpowers/RESUME-*.md
