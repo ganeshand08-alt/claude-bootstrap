@@ -45,20 +45,7 @@ knowledge vault with ingest, file-based memory, and session handoffs — configu
 
 ## Privacy
 
-This repo ships **zero personal data** — only templates, empty scaffolds, and generic config. A
-privacy grep-guard (`scripts/prepublish-check.sh`) scans the tree against a denylist and fails on any
-match. There is **no phone-home, no telemetry, and no link back to the author**. Module installers
-pull skills/plugins from their upstream sources rather than redistributing them.
-
-The denylist itself is **not** baked into the published guard (that would leak the very names it
-guards). Copy the template and fill in your own tokens — your copy is gitignored and never published:
-```bash
-cp scripts/denylist.example scripts/denylist.local   # then edit denylist.local
-```
-Email and phone patterns are built in and always run. Run the guard before publishing any change:
-```bash
-bash scripts/prepublish-check.sh
-```
+This repo ships **zero personal data** — only templates, empty scaffolds, and generic config. 
 
 ## OS support
 
