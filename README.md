@@ -52,20 +52,7 @@ This repo ships **zero personal data** — only templates, empty scaffolds, and 
 WSL, macOS, and Linux. All scripts are POSIX-bash. Windows users run inside WSL. Native
 (non-WSL) Windows is not supported.
 
-## Tests
 
-```bash
-for t in tests/test_*.sh; do echo "== $t"; bash "$t"; done
-```
-
-## Publishing this repo
-
-The build produces the file tree only. Initialise git and upload from your own machine:
-```bash
-git init && git add -A && git commit -m "initial commit" && git push
-```
-Before the first push, run `bash scripts/prepublish-check.sh` and confirm it reports clean. Set your
-name in `LICENSE` (replace `<YOUR NAME>`).
 
 ## License
 
